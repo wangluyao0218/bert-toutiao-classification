@@ -1,0 +1,7 @@
+numpy==1.23.5
+safetensors==0.8.0
+scikit-learn==1.9.1
+swanlab==0.10.3
+torch==2.14.1
+tqdm==4.70.1
+transformers==4.57.6
