@@ -1,0 +1,33 @@
+{
+    "model_path": "./bert-base-chinese",
+    "train_path": "data/train_3k.txt",
+    "dev_path": "data/dev_1k.txt",
+    "test_path": "data/test_1k.txt",
+    "label_map_path": "data/label_map.json",
+
+    "num_labels": 15,
+    "max_length": 128,
+    "batch_size": 16,
+
+    "bert_lr": 2e-5,
+    "fc_lr": 1e-4,
+    "epochs": 6,
+    "dropout": 0.1,
+    "weight_decay": 0.01,
+    "warmup_ratio": 0.0,
+    "max_grad_norm": 1.0,
+
+    "early_stopping": true,
+    "patience": 2,
+    "min_delta": 0.0,
+
+    "label_smoothing": 0.0,
+    "random_seed": 42,
+
+    "checkpoint_dir": "output/checkpoints/best_model",
+    "results_dir": "output/results",
+
+    "use_swanlab": true,
+    "swanlab_project": "bert-toutiao-Demo1",
+    "experiment_name": "bert-final1"
+}
